@@ -1636,8 +1636,7 @@
       if (extras.length) lines.push(`- Yêu cầu thêm: ${extras.join(", ")}`);
       if (note) lines.push(`- Ghi chú: ${note}`);
       lines.push("Nhờ home xác nhận giá cuối cùng, WC riêng/chung và đặt cọc nhé. Cảm ơn home!");
-      const text = lines.join("
-");
+      const text = lines.join("\n");
       msgOutput.value = text;
       mailLink.href = `mailto:dalatcuihomestay@gmail.com?subject=${encodeURIComponent("Hỏi phòng " + SITE_CONFIG.brandName + " - " + fmtVN(cin))}&body=${encodeURIComponent(text)}`;
     };
